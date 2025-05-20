@@ -5,5 +5,5 @@
 
 ### 1.2 Mapa de navegação
 ![Mapa de Navegação](https://github.com/user-attachments/assets/134c4c2b-6c15-49d8-ae20-cf7ddb18ac9a)
-- clicando em cada item da lista, o usuário é direcionado para a tela do respectivo filme, ou seja, quando o usuário clicar no item de Five Nights at Freddy's ele é direcionado para a tela desse filme
+- Clicando em cada item da lista, o usuário é direcionado para a tela do respectivo filme, ou seja, quando o usuário clicar no item de Five Nights at Freddy's ele é direcionado para a tela desse filme. O ler mais é um atrativo visual para que o usuário clique no item e seja direcionado para a tela daquele filme.
 
