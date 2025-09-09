@@ -1,3 +1,8 @@
+# Main
+<img width="642" height="694" alt="image" src="https://github.com/user-attachments/assets/537613c1-4958-460b-ad0f-c8122e6cb891" /><br>
+
+
+
 # Classe filmes <br>
 ![image](https://github.com/user-attachments/assets/a9ee263c-bd9b-4855-acee-06710f3618fe)<br>
 
