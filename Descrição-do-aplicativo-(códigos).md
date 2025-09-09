@@ -1,26 +1,34 @@
 # Classe filmes <br>
 ![image](https://github.com/user-attachments/assets/a9ee263c-bd9b-4855-acee-06710f3618fe)<br>
 
-- Classe filmes, feita para armazenar as informações da lista filme, para abrir as imagens dos filmes que estarão sendo apresentadas na tela. 
+- Classe filmes, feita para armazenar as informações da lista filme, para abrir as imagens dos filmes que estarão sendo apresentadas na tela. (foi apagada por não ter mais funcionalidade, já que a lista acabou sendo substituida pelo json no console)
 
 
 # Classe filme <br>
 
-![image](https://github.com/user-attachments/assets/76382c1b-7d4e-4cdb-bf05-42d0dafffb9d)<br>
+<img width="765" height="692" alt="image" src="https://github.com/user-attachments/assets/ca2553b2-0de3-4735-897e-4f460b123d71" /><br>
+<img width="835" height="506" alt="image" src="https://github.com/user-attachments/assets/e2ccef8f-2749-473d-a15b-d8d49f6101c2" /><br>
+
 
 - Classe filme, feita para armazenar as informações da lista filme, para apresentar os textos na tela (com nome, sinopse, imagem não clicavel, genero, sinopse, dado de lançamento, direção, elenco, empresa produtora do filme e link do filme). 
 
 # Classe elenco <br>
 
-![image](https://github.com/user-attachments/assets/1239efee-beb0-414d-bf1c-8454868a482b)<br>
+<img width="456" height="222" alt="image" src="https://github.com/user-attachments/assets/ebd5a1d3-6e94-4b7d-a0cd-2f8f70739fac" /><br>
 
 - Classe elenco, feita para armazenar as informações do elenco do filme, composto por ator e personagem, que será apresentada em forma de texto na tela. 
 
 # Classe Pagina1 <br>
 
-![image](https://github.com/user-attachments/assets/a1826b04-3e9a-4fed-b50a-926517e7eb1d)
+<img width="1211" height="622" alt="image" src="https://github.com/user-attachments/assets/4100106a-7550-4eb4-9f72-bc53b69cf4fe" /><br>
+<img width="1076" height="397" alt="image" src="https://github.com/user-attachments/assets/ba60a6be-3db9-46b4-a878-5acc0621caad" /><br>
+<img width="759" height="469" alt="image" src="https://github.com/user-attachments/assets/06f5f7de-8877-4f70-8678-e4edc5f11dfa" /><br>
+<img width="923" height="636" alt="image" src="https://github.com/user-attachments/assets/cd0e0517-e7c1-40ee-a4b3-0258b9794bc1" />
 
-- Classe pagina1, feita para armazenar widgets e ações presentes na tela inicial (onde ficarão os posters e futuramente lista de previes dos filmes).
+
+
+
+- Classe pagina1, feita para armazenar widgets e ações presentes na tela inicial (posters, botões de direcionamento de página e nomes dos filmes).
 
 ## Criando o widget, appBar e editando background <br>
 
@@ -30,18 +38,26 @@
 
 ## Body <br>
 
-![image](https://github.com/user-attachments/assets/dcb1f281-dfdd-4270-8893-32d89ccafa9d)
-![image](https://github.com/user-attachments/assets/51bf9ccf-9bbe-41b3-b296-c20e422c2ff5)
-
-
-- No body estão sendo colocadas as informações do widget, que é composto por uma imagem do filme e um botão que ao ser clicado direcionará o usuário para a tela 2.
+<img width="916" height="538" alt="image" src="https://github.com/user-attachments/assets/96292697-26d9-4505-b004-070e769ae738" />
+<img width="798" height="449" alt="image" src="https://github.com/user-attachments/assets/ed4d6b56-118b-47a9-8487-cbd6ef7ffa92" />
 
 
 
+- No body estão sendo colocadas as informações do widget, que é composto por uma imagem do filme e um botão que ao ser clicado direcionará o usuário para a tela 2. Além disso, agora as imagens estão listadas por números, de forma que ao clicar na imagem 1, por exemplo, o usuário irá ser direcionado á tela com o mesmo número correspondente, corrigindo o erro de todos os botões irem para a mesma tela.
 
-# Classe TelaFilmes <br>
+## Botões <br>
 
-![image](https://github.com/user-attachments/assets/5324c702-4e52-4bd3-9cdc-3b7c83616f8f)
+<img width="947" height="630" alt="image" src="https://github.com/user-attachments/assets/012d372d-7f16-465a-8540-7acbe0652c72" />
+
+- Configurando botões dos filmes e suas propriedades.
+
+
+
+
+# Classe pagina2 <br>
+
+<img width="702" height="231" alt="image" src="https://github.com/user-attachments/assets/5e1fec34-1fe3-4913-b6bd-d749d595ceba" />
+
 
 - Classe que representa a tela de filmes, nela estará contido o carrossel de imagens do filme, lista das classes filmes, filme e elenco e um botão para retorno á tela inicial.
 
@@ -53,7 +69,12 @@
 
 ## Lista de Filmes <br>
 
-![image](https://github.com/user-attachments/assets/41658cc7-f4a7-480e-b869-c06de1c0726f)
+<img width="1250" height="434" alt="image" src="https://github.com/user-attachments/assets/5739584c-69f2-46f2-94fb-f83f05d01c94" />
+<img width="1331" height="364" alt="image" src="https://github.com/user-attachments/assets/1412a73e-208f-48be-8b50-4d9bc6b4b7cb" />
+<img width="1197" height="344" alt="image" src="https://github.com/user-attachments/assets/b77331b1-6208-478c-a3c1-6bd6c8788584" />
+<img width="1228" height="368" alt="image" src="https://github.com/user-attachments/assets/9624a83f-b3fe-4ec2-8663-cba1c7358c59" />
+<img width="1485" height="384" alt="image" src="https://github.com/user-attachments/assets/16d192f7-78be-4a7c-828b-df4ac690f7e3" />
+
 
 - Lista herdada das classes Filme e Elenco, nela estarão as informações principais dos filmes apresentados.
 
@@ -82,5 +103,11 @@
 ![image](https://github.com/user-attachments/assets/8f941ee8-e149-4ca4-afb7-b006fec5c5dc)
 
 - Botão com funcionalidade para voltar á tela inicial (pagina1).
+
+## Botões de atalho para redes sociais e youtube
+
+<img width="586" height="592" alt="image" src="https://github.com/user-attachments/assets/292d891c-1741-4551-9a3e-a421888f1ae4" />
+
+- Botões que usam das funções "abrelink" e "abreRedes' para detectar o link dos respectivos filmes e direcionar o usuário de acordo com os caminhos dados.
 
 
