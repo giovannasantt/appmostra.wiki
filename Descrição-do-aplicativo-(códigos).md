@@ -1,7 +1,7 @@
 # Main
 <img width="642" height="694" alt="image" src="https://github.com/user-attachments/assets/537613c1-4958-460b-ad0f-c8122e6cb891" /><br>
 
-
+- Esse código carrega um arquivo JSON com dados de filmes, imprime cada filme no console e depois inicia um aplicativo Flutter exibindo a tela Paginal como página inicial.
 
 # Classe filmes <br>
 ![image](https://github.com/user-attachments/assets/a9ee263c-bd9b-4855-acee-06710f3618fe)<br>
@@ -115,4 +115,7 @@
 
 - Botões que usam das funções "abrelink" e "abreRedes' para detectar o link dos respectivos filmes e direcionar o usuário de acordo com os caminhos dados.
 
+# JSON
+<img width="1872" height="816" alt="Json" src="https://github.com/user-attachments/assets/73237038-e2a8-4708-8214-3ad286146fd0" />
 
+- É uma listagem de todos os filmes, guardando titulo, descrição, imagem, gênero e ano de lançamento.
